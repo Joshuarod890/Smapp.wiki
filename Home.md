@@ -1,6 +1,6 @@
 # Project Documentation for the Smapp App
 
-[Functional Requirements](https://github.com/Joshuarod890/Smapp/wiki/Functional-Requirements-Document)
+[Functional Requirements](https://github.com/Joshuarod890/Smapp/wiki/Functional-Requirements)
 
 [Use-Case Diagram](https://github.com/Joshuarod890/Smapp/wiki/Use-Case-Diagram)
 
